@@ -1,0 +1,56 @@
+/* 
+00aeef - main blue
+B4EAFF- light blue
+DEDEDE - light gray 
+eaeaea - lighter gray
+FBFCF8 - offwhite "pearl"
+*/
+
+body {
+    /* background-image: url('background1.jpg'); */
+    background-color: #f8f9fa;
+    color: black;
+    padding: 0px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  background-color: #f8f9fa;
+
+}
+
+.navbar-nav .nav-link {
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: #00aeef;
+  color: #000;
+}
+
+/*homepage*/
+.container {
+    padding: 30px;
+}
+
+.smallstate {
+    height: auto;
+    max-width: 100%;
+    justify-content: center;
+    display: flex;
+    padding: 20px;
+}
+
+
+/*this is the footer*/
+.Footer {
+    background-color: #B4EAFF;
+    border-radius: 25px;
+    color: #000000;
+    text-align: center;
+    margin: 10px;
+}
