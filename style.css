@@ -4,6 +4,95 @@ B4EAFF- light blue
 DEDEDE - light gray 
 eaeaea - lighter gray
 FBFCF8 - offwhite "pearl"
+EBE9E9 - Alabastor gray
+FFBF00 - Amber gold
+*/
+
+body {
+    background-color: #FFEBAD;
+    color: black;
+    padding: 0px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  background-color: #FFEBAD;
+}
+
+.navbar-nav .nav-link {
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: #00aeef;
+  color: #000;
+}
+
+/*homepage*/
+.container {
+    padding: 30px;
+}
+
+/*this is the footer*/
+.Footer {
+    background-color: #00aeef;
+    padding: 50px;
+}
+
+.fa {
+  padding: 20px;
+  font-size: 30px;
+  width: 70px;
+  text-align: center;
+  text-decoration: none;
+  margin: 5px 2px;
+}
+
+.fa:hover {
+    opacity: 0.7;
+}
+
+.fa-instagram {
+  background: #125688;
+  color: white;
+}
+
+.fa-facebook {
+  background: #125688;
+  color: white;
+}
+
+/* this is the carousel */
+.carousel {
+  margin-bottom: 4rem;
+}
+/* Since positioning the image, we need to help out the caption */
+.carousel-caption {
+  bottom: 3rem;
+  z-index: 10;
+}
+
+/* Declare heights because of positioning of img element */
+.carousel-item {
+  height: 32rem;
+  background-color: #777;
+}
+.carousel-item > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  height: 32rem;
+}/* 
+00aeef - main blue
+B4EAFF- light blue
+DEDEDE - light gray 
+eaeaea - lighter gray
+FBFCF8 - offwhite "pearl"
 */
 
 body {
