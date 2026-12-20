@@ -37,6 +37,91 @@ body {
     padding: 30px;
 }
 
+
+/* this is the carousel */
+.carousel {
+  margin-bottom: 4rem;
+}
+/* Since positioning the image, we need to help out the caption */
+.carousel-caption {
+  bottom: 3rem;
+  z-index: 10;
+}
+
+/* Declare heights because of positioning of img element */
+.carousel-item {
+  height: 32rem;
+  background-color: #777;
+}
+.carousel-item > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  height: 32rem;
+}
+
+/*classes page*/
+.jumbotron {
+background-color: #B4EAFF;
+}
+
+.row {
+  margin-bottom: 1rem;
+  padding: 10px;
+}
+.row .row {
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+[class*="col-"] {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: rgba(86, 61, 124, .15);
+  border: 1px solid rgba(86, 61, 124, .2);
+}
+
+/* who we are page */
+.whoweare {
+  background-color: #EBE9E9;
+  width: 800px;
+  border: 50px solid #00aeef;
+  padding: 10px;
+  margin: 50px;
+}
+h1 {
+  text-align: center;
+  padding: 30px;
+}
+
+/*
+.d-md-flex {
+  background-color: #00aeef;
+} */
+/*
+.my-3 {
+  background-color: #B4EAFF;
+} */
+
+.column {
+  float: left;
+  width: 25%;
+  padding: 60px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+  }
+}
+
 /*this is the footer*/
 .Footer {
     background-color: #00aeef;
@@ -64,82 +149,4 @@ body {
 .fa-facebook {
   background: #125688;
   color: white;
-}
-
-/* this is the carousel */
-.carousel {
-  margin-bottom: 4rem;
-}
-/* Since positioning the image, we need to help out the caption */
-.carousel-caption {
-  bottom: 3rem;
-  z-index: 10;
-}
-
-/* Declare heights because of positioning of img element */
-.carousel-item {
-  height: 32rem;
-  background-color: #777;
-}
-.carousel-item > img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  min-width: 100%;
-  height: 32rem;
-}/* 
-00aeef - main blue
-B4EAFF- light blue
-DEDEDE - light gray 
-eaeaea - lighter gray
-FBFCF8 - offwhite "pearl"
-*/
-
-body {
-    /* background-image: url('background1.jpg'); */
-    background-color: #f8f9fa;
-    color: black;
-    padding: 0px;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-.header {
-  display: flex;
-  justify-content: center;
-  padding: 10px;
-  background-color: #f8f9fa;
-
-}
-
-.navbar-nav .nav-link {
-  border-radius: 6px;
-  padding: 0.5rem 1rem;
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.navbar-nav .nav-link:hover {
-  background-color: #00aeef;
-  color: #000;
-}
-
-/*homepage*/
-.container {
-    padding: 30px;
-}
-
-.smallstate {
-    height: auto;
-    max-width: 100%;
-    justify-content: center;
-    display: flex;
-    padding: 20px;
-}
-
-
-/*this is the footer*/
-.Footer {
-    background-color: #B4EAFF;
-    border-radius: 25px;
-    color: #000000;
-    text-align: center;
-    margin: 10px;
 }
