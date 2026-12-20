@@ -5,6 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> <!--for the social media icons-->
   <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
@@ -13,13 +14,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header>
-		<div class="smallstate">
-<img src="SSBR_Bold_1LineBlack_2.png" class="rounded" alt="#">
-</div>
-    <!-- header<div class="text-center header-text p-5"></div> -->
-	</header>
 
 <nav class="navbar navbar-expand-sm bg-light navbar-light py-4"> 
 <!-- Brand/logo -->
@@ -58,19 +52,70 @@
   </div>  
 </nav>
 
+    <main role="main">
+
+      <div id="myCarousel" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+          <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+          <li data-target="#myCarousel" data-slide-to="1"></li>
+          <li data-target="#myCarousel" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img class="first-slide" src="IMG_1229.jpg" alt="First slide">
+            <div class="container">
+              <div class="carousel-caption text-left">
+                <h1>Example headline.</h1>
+                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+                <p><a class="btn btn-lg btn-primary" href="#" role="button">Sign up today</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img class="second-slide" src="IMG_0396.JPG" alt="Second slide">
+            <div class="container">
+              <div class="carousel-caption">
+                <h1>Another example headline.</h1>
+                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+                <p><a class="btn btn-lg btn-primary" href="#" role="button">Learn more</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img class="third-slide" src="IMG_0051.jpg" alt="Third slide">
+            <div class="container">
+              <div class="carousel-caption text-right">
+                <h1>One more for good measure.</h1>
+                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+                <p><a class="btn btn-lg btn-primary" href="#" role="button">Browse gallery</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#myCarousel" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+      </main>
+
+<!--
 <div class="jumbotron text-center">
   <h1>Welcome</h1>
   <p>Providence Swing strives to spread the joy of Lindy Hop and other dances of the Swing Era. We aim to sustain a vibrant community of dancers in Rhode Island, providing an inclusive space to dancers - with a focus on rhythm, movement, and historical context. </p> 
-</div>
+</div>-->
 
 <!--album code-->
 <div class="album py-5 bg-light">
         <div class="container">
-
           <div class="row">
             <div class="col-md-4">
               <div class="card mb-4 box-shadow">
-                <img src="IMG_3921.jpeg" alt="..." class="img-thumbnail">                
+                <img src="IMG_1107.jpg" alt="..." class="img-thumbnail">                
                 <div class="card-body">
                   <h1 class="card-text">Classes</h1>
                   <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
@@ -98,7 +143,7 @@
             </div>
             <div class="col-md-4">
               <div class="card mb-4 box-shadow">
-                <img src="DSC_0383_mn.jpg" alt="..." class="img-thumbnail">                
+                <img src="IMG_0223.jpg" alt="..." class="img-thumbnail">                
                 <div class="card-body">
                   <h1 class="card-text">Opportunities</h1>
                   <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
@@ -112,11 +157,46 @@
             </div>
             </div>
             </div>
+            </div>
 <!--album code fin-->
 
-<div class="Footer">
-  <p>Footer</p>
+<!--featurette start-->
+<div class="container marketing">
+        
+<hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-7">
+            <h2 class="featurette-heading">Our Mission Statement:</h2>
+            <p class="lead">Providence Swings is a registered Non-Profit. Our goal is to spread the joy of Lindy Hop  and other dances of the Swing Era. We want to build and sustain a vibrant community of dancers in Rhode Island. We are excited to provide an inclusive space with a focus on rhythm, movement, and historical context.</p>
+          </div>
+          <div class="col-md-5">
+            <img class="featurette-image img-fluid mx-auto" src="IMG_1236.jpg" alt="Generic placeholder image">
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-7 order-md-2">
+            <h2 class="featurette-heading">Something here, idk.</h2> <!--<span class="text-muted">See for yourself.</span>-->
+            <p class="lead">Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper. Praesent commodo cursus magna, vel scelerisque nisl consectetur. Fusce dapibus, tellus ac cursus commodo.</p>
+          </div>
+          <div class="col-md-5 order-md-1">
+            <img class="featurette-image img-fluid mx-auto" src="IMG_3909(1).jpeg" alt="Generic placeholder image">
+          </div>
+        </div>
 </div>
+<!--featurette end-->
+
+<footer class="Footer">
+        <p class="float-right"><a href="#">Back to top</a></p>
+        <p>&copy; 2026 Providence Swings, Inc. &middot;</p>
+        <p>
+<a href="#" class="fa fa-facebook"></a>
+<a href="#" class="fa fa-instagram"></a>
+        </p>
+      </footer>
 
 </body>
 </html>
